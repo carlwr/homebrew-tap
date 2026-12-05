@@ -21,6 +21,12 @@
 * repo: [carlwr/makewash](https://github.com/carlwr/makewash)
 * install command: `brew install carlwr/tap/makewash`
 
+`zshref`
+
+* _Offline zsh reference for agents and scripts: CLI and MCP server_
+* repo: [carlwr/zsh-lexicon](https://github.com/carlwr/zsh-lexicon/tree/main/crates/zshref)
+* install command: `brew install carlwr/tap/zshref`
+
 
 ## Repo layout
 
