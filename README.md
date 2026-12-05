@@ -1,8 +1,5 @@
 # Homebrew tap `carlwr/tap`
 
-[![brew test-bot](https://github.com/carlwr/homebrew-tap/actions/workflows/tests.yml/badge.svg)](https://github.com/carlwr/homebrew-tap/actions/workflows/tests.yml)
-<br>
-
 
 ## In this tap
 
