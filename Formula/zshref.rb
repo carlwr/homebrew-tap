@@ -1,8 +1,8 @@
 class Zshref < Formula
   desc "Offline zsh reference for agents and scripts: CLI and MCP server"
   homepage "https://github.com/carlwr/zsh-lexicon/tree/main/crates/zshref"
-  url "https://static.crates.io/crates/zshref/zshref-0.1.0.crate"
-  sha256 "d6460d3f24daf3dda8eb8129221d93ee540610ec019b5a82dcfdc4e82a98630c"
+  url "https://static.crates.io/crates/zshref/zshref-0.1.1.crate"
+  sha256 "4ca0223c9f1314e1c242c380a8edb77f70d1dfadb1ed7f36820b06bac0907597"
   license "MIT"
 
   depends_on "rust" => :build
